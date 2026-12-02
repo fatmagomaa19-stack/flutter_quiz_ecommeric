@@ -34,3 +34,229 @@ class CartItem {
     required this.image,
   });
 }
+
+// ════════════════════════════════════════════════════════════════════════════════
+
+// ════════ Exception caught by gestures library ══════════════════════════════════
+// Null check operator used on a null value
+// ════════════════════════════════════════════════════════════════════════════════
+
+// ════════ Exception caught by gestures library ══════════════════════════════════
+// Null check operator used on a null value
+// ════════════════════════════════════════════════════════════════════════════════
+
+// ════════ Exception caught by gestures library ══════════════════════════════════
+// Null check operator used on a null value
+// ════════════════════════════════════════════════════════════════════════════════
+
+// ════════ Exception caught by gestures library ══════════════════════════════════
+// Null check operator used on a null value
+// ════════════════════════════════════════════════════════════════════════════════
+
+// ════════ Exception caught by gestures library ══════════════════════════════════
+// Null check operator used on a null value
+// ════════════════════════════════════════════════════════════════════════════════
+
+// ════════ Exception caught by gestures library ══════════════════════════════════
+// Null check operator used on a null value
+// ════════════════════════════════════════════════════════════════════════════════
+
+// ════════ Exception caught by gestures library ══════════════════════════════════
+// Null check operator used on a null value
+// ════════════════════════════════════════════════════════════════════════════════
+
+// ════════ Exception caught by gestures library ══════════════════════════════════
+// Null check operator used on a null value
+// ════════════════════════════════════════════════════════════════════════════════
+
+// ════════ Exception caught by gestures library ══════════════════════════════════
+// Null check operator used on a null value
+// ════════════════════════════════════════════════════════════════════════════════
+
+// ════════ Exception caught by gestures library ══════════════════════════════════
+// Null check operator used on a null value
+// ════════════════════════════════════════════════════════════════════════════════
+
+// ════════ Exception caught by gestures library ══════════════════════════════════
+// Null check operator used on a null value
+// ════════════════════════════════════════════════════════════════════════════════
+
+// ════════ Exception caught by gestures library ══════════════════════════════════
+// Null check operator used on a null value
+// ════════════════════════════════════════════════════════════════════════════════
+
+// ════════ Exception caught by gestures library ══════════════════════════════════
+// Null check operator used on a null value
+// ════════════════════════════════════════════════════════════════════════════════
+
+// ════════ Exception caught by gestures library ══════════════════════════════════
+// Null check operator used on a null value
+// ════════════════════════════════════════════════════════════════════════════════
+
+// ════════ Exception caught by gestures library ══════════════════════════════════
+// Null check operator used on a null value
+// ════════════════════════════════════════════════════════════════════════════════
+
+// ════════ Exception caught by gestures library ══════════════════════════════════
+// Null check operator used on a null value
+// ════════════════════════════════════════════════════════════════════════════════
+
+// ════════ Exception caught by gestures library ══════════════════════════════════
+// Null check operator used on a null value
+// ════════════════════════════════════════════════════════════════════════════════
+
+// ════════ Exception caught by gestures library ══════════════════════════════════
+// Null check operator used on a null value
+// ════════════════════════════════════════════════════════════════════════════════
+
+// ════════ Exception caught by gestures library ══════════════════════════════════
+// Null check operator used on a null value
+// ════════════════════════════════════════════════════════════════════════════════
+
+// ════════ Exception caught by gestures library ══════════════════════════════════
+// Null check operator used on a null value
+// ════════════════════════════════════════════════════════════════════════════════
+
+// ════════ Exception caught by gestures library ══════════════════════════════════
+// Null check operator used on a null value
+// ════════════════════════════════════════════════════════════════════════════════
+
+// ════════ Exception caught by gestures library ══════════════════════════════════
+// Null check operator used on a null value
+// ════════════════════════════════════════════════════════════════════════════════
+
+// ════════ Exception caught by gestures library ══════════════════════════════════
+// Null check operator used on a null value
+// ════════════════════════════════════════════════════════════════════════════════
+
+// ════════ Exception caught by gestures library ══════════════════════════════════
+// Null check operator used on a null value
+// ════════════════════════════════════════════════════════════════════════════════
+
+// ════════ Exception caught by gestures library ══════════════════════════════════
+// Null check operator used on a null value
+// ════════════════════════════════════════════════════════════════════════════════
+
+// ════════ Exception caught by gestures library ══════════════════════════════════
+// Null check operator used on a null value
+// ════════════════════════════════════════════════════════════════════════════════
+
+// ════════ Exception caught by gestures library ══════════════════════════════════
+// Null check operator used on a null value
+// ════════════════════════════════════════════════════════════════════════════════
+
+// ════════ Exception caught by gestures library ══════════════════════════════════
+// Null check operator used on a null value
+// ════════════════════════════════════════════════════════════════════════════════
+
+// ════════ Exception caught by gestures library ══════════════════════════════════
+// Null check operator used on a null value
+// ════════════════════════════════════════════════════════════════════════════════
+
+// ════════ Exception caught by gestures library ══════════════════════════════════
+// Null check operator used on a null value
+// ════════════════════════════════════════════════════════════════════════════════
+
+// ════════ Exception caught by gestures library ══════════════════════════════════
+// Null check operator used on a null value
+// ════════════════════════════════════════════════════════════════════════════════
+
+// ════════ Exception caught by gestures library ══════════════════════════════════
+// Null check operator used on a null value
+// ════════════════════════════════════════════════════════════════════════════════
+
+// ════════ Exception caught by gestures library ══════════════════════════════════
+// Null check operator used on a null value
+// ════════════════════════════════════════════════════════════════════════════════
+
+// ════════ Exception caught by gestures library ══════════════════════════════════
+// Null check operator used on a null value
+// ════════════════════════════════════════════════════════════════════════════════
+
+// ════════ Exception caught by gestures library ══════════════════════════════════
+// Null check operator used on a null value
+// ════════════════════════════════════════════════════════════════════════════════
+
+// ════════ Exception caught by gestures library ══════════════════════════════════
+// Null check operator used on a null value
+// ════════════════════════════════════════════════════════════════════════════════
+
+// ════════ Exception caught by gestures library ══════════════════════════════════
+// Null check operator used on a null value
+// ════════════════════════════════════════════════════════════════════════════════
+
+// ════════ Exception caught by gestures library ══════════════════════════════════
+// Null check operator used on a null value
+// ════════════════════════════════════════════════════════════════════════════════
+
+// ════════ Exception caught by gestures library ══════════════════════════════════
+// Null check operator used on a null value
+// ════════════════════════════════════════════════════════════════════════════════
+
+// ════════ Exception caught by gestures library ══════════════════════════════════
+// Null check operator used on a null value
+// ════════════════════════════════════════════════════════════════════════════════
+
+// ════════ Exception caught by gestures library ══════════════════════════════════
+// Null check operator used on a null value
+// ════════════════════════════════════════════════════════════════════════════════
+
+// ════════ Exception caught by gestures library ══════════════════════════════════
+// Null check operator used on a null value
+// ════════════════════════════════════════════════════════════════════════════════
+
+// ════════ Exception caught by gestures library ══════════════════════════════════
+// Null check operator used on a null value
+// ════════════════════════════════════════════════════════════════════════════════
+
+// ════════ Exception caught by gestures library ══════════════════════════════════
+// Null check operator used on a null value
+// ════════════════════════════════════════════════════════════════════════════════
+
+// ════════ Exception caught by gestures library ══════════════════════════════════
+// Null check operator used on a null value
+// ════════════════════════════════════════════════════════════════════════════════
+
+// ════════ Exception caught by gestures library ══════════════════════════════════
+// Null check operator used on a null value
+// ════════════════════════════════════════════════════════════════════════════════
+
+// ════════ Exception caught by gestures library ══════════════════════════════════
+// Null check operator used on a null value
+// ════════════════════════════════════════════════════════════════════════════════
+
+// ════════ Exception caught by gestures library ══════════════════════════════════
+// Null check operator used on a null value
+// ════════════════════════════════════════════════════════════════════════════════
+
+// ════════ Exception caught by gestures library ══════════════════════════════════
+// Null check operator used on a null value
+// ════════════════════════════════════════════════════════════════════════════════
+
+// ════════ Exception caught by gestures library ══════════════════════════════════
+// Null check operator used on a null value
+// ════════════════════════════════════════════════════════════════════════════════
+
+// ════════ Exception caught by gestures library ══════════════════════════════════
+// Null check operator used on a null value
+// ════════════════════════════════════════════════════════════════════════════════
+
+// ════════ Exception caught by gestures library ══════════════════════════════════
+// Null check operator used on a null value
+// ════════════════════════════════════════════════════════════════════════════════
+
+// ════════ Exception caught by gestures library ══════════════════════════════════
+// Null check operator used on a null value
+// ════════════════════════════════════════════════════════════════════════════════
+
+// ════════ Exception caught by gestures library ══════════════════════════════════
+// Null check operator used on a null value
+// ════════════════════════════════════════════════════════════════════════════════
+
+// ════════ Exception caught by gestures library ══════════════════════════════════
+// Null check operator used on a null value
+// ════════════════════════════════════════════════════════════════════════════════
+
+// ════════ Exception caught by scheduler library ═════════════════════════════════
+// 'package:flutter/src/rendering/object.dart': Failed assertion: line 5724 pos 14: '!semantics.parentDataDirty': is not true.
+// ════════════════════════════════════════════════════════════════════════════════

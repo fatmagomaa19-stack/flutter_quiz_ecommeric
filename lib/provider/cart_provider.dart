@@ -13,7 +13,7 @@ class CartProvider extends ChangeNotifier {
     required int ProductId,
     required int quantity,
   }) async {
-    await CartService.addtocart(ProductId: ProductId, quantity: quantity);
+    await CartService.addtocart(productId: ProductId, quantity: quantity);
     await getcartpro();
   }
 

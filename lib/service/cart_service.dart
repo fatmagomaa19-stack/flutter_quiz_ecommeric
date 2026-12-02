@@ -21,7 +21,7 @@ class CartService {
   }
 
   static Future<void> addtocart({
-    required int ProductId,
+    required int productId,
     required int quantity,
   }) async {
     try {
@@ -30,7 +30,7 @@ class CartService {
       Response response = await dio.post(
         "https://e-shoppingapi.runasp.net/api/Cart",
         options: Options(headers: {"Authorization": "Bearer $token"}),
-        data: {"ProuductId": ProductId, "quantity": quantity},
+        data: {"ProuductId": productId, "quantity": quantity},
       );
     } on DioException catch (dioerror) {
       throw Exception(dioerror.message);
