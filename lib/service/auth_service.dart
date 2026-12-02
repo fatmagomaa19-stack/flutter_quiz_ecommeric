@@ -13,7 +13,9 @@ class AuthService {
         "https://e-shoppingapi.runasp.net/api/auth/login",
         data: {"Email": email, "Password": password},
       );
+      print("LOGIN RESPONSE: ${response.data}");
       AuthModel model = AuthModel.fromJson(response.data);
+      print("LOGIN DATA: ${model.data}");
       SharedPreferences prefs = await SharedPreferences.getInstance();
       await prefs.setString("token", model.data!["token"]);
 
@@ -41,6 +43,9 @@ class AuthService {
           "Phone": phone,
         },
       );
+
+print(response.data);
+
       return AuthModel.fromJson(response.data);
     } on DioException catch (dioerror) {
       throw Exception(dioerror.message);

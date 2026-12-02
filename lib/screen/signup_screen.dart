@@ -68,9 +68,11 @@ class SignupScreen extends StatelessWidget {
               ElevatedButton(
                 onPressed: () async {
                   if (fromKey.currentState!.validate()) {
-                    final bool success = await providerobj.loginprovider(
+                    final bool success = await providerobj.registerprovider(
                       email: email.text,
                       password: password.text,
+                      name: name.text,
+                      phone: phone.text
                     );
                     ScaffoldMessenger.of(context).showSnackBar(
                       SnackBar(
