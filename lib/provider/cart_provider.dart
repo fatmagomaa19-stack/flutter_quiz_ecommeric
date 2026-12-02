@@ -11,7 +11,7 @@ class CartProvider extends ChangeNotifier {
 
   Future<void> addcartpro({
     required int ProductId,
-    required int quantity,
+    required num quantity,
   }) async {
     await CartService.addtocart(productId: ProductId, quantity: quantity);
     await getcartpro();
@@ -19,7 +19,7 @@ class CartProvider extends ChangeNotifier {
 
   Future<void> updatecartpro({
     required int cartid,
-    required int quantity,
+    required num quantity,
   }) async {
     await CartService.Updatetocart(cartid: cartid, quantity: quantity);
     await getcartpro();

@@ -17,7 +17,6 @@ class CartScreen extends StatelessWidget {
           " Your Cart",
           style: TextStyle(color: Colors.white, fontWeight: .bold),
         ),
-        leading: Icon(Icons.arrow_back),
       ),
       body: Consumer<CartProvider>(
         builder: (context, value, child) {

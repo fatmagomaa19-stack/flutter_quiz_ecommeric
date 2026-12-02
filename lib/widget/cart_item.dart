@@ -29,36 +29,41 @@ class CustomerCartItem extends StatelessWidget {
         " \$ ${cart.price}",
         style: TextStyle(color: Colors.blue, fontWeight: .bold),
       ),
-      trailing: Row(
-        children: [
-          IconButton(
-            onPressed: () {
-              if (cart.quantity > 1) {
-                providerobj.updatecartpro(cartid: cart.id, quantity: 1);
-              }
-            },
-            icon: Icon(Icons.remove, color: Colors.grey.shade700),
-          ),
-          SizedBox(width: 2),
-          Text(
-            "${cart.quantity}",
-            style: TextStyle(color: Colors.black, fontWeight: .bold),
-          ),
-          SizedBox(width: 2),
-          IconButton(
-            onPressed: () {
-              providerobj.updatecartpro(cartid: cart.id, quantity: 1);
-            },
-            icon: Icon(Icons.add, color: Colors.grey.shade700),
-          ),
-          SizedBox(width: 3),
-          IconButton(
-            onPressed: () {
-              providerobj.deletecartpro(cartid: cart.id);
-            },
-            icon: Icon(Icons.delete, color: Colors.red.shade700),
-          ),
-        ],
+      trailing: SizedBox(
+        width: 150,
+        child: Row(
+              mainAxisSize: MainAxisSize.min,
+
+          children: [
+            IconButton(
+              onPressed: () {
+                if (cart.quantity > 1) {
+                  providerobj.updatecartpro(cartid: cart.id, quantity: cart.quantity-1);
+                }
+              },
+              icon: Icon(Icons.remove, color: Colors.grey.shade700),
+            ),
+            SizedBox(width: 2),
+            Text(
+              "${cart.quantity}",
+              style: TextStyle(color: Colors.black, fontWeight: .bold),
+            ),
+            SizedBox(width: 2),
+            IconButton(
+              onPressed: () {
+                providerobj.updatecartpro(cartid: cart.id, quantity: cart.quantity+1);
+              },
+              icon: Icon(Icons.add, color: Colors.grey.shade700),
+            ),
+            SizedBox(width: 3),
+            IconButton(
+              onPressed: () {
+                providerobj.deletecartpro(cartid: cart.id);
+              },
+              icon: Icon(Icons.delete, color: Colors.red.shade700),
+            ),
+          ],
+        ),
       ),
     );
   }
