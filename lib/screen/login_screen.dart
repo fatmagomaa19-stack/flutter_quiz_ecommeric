@@ -48,6 +48,7 @@ class LoginScreen extends StatelessWidget {
                 prefixIcon: Icons.lock,
                 contrroler: password,
                 sufixIcon: Icons.visibility,
+                obscure: true,
               ),
               SizedBox(height: 10),
               ElevatedButton(

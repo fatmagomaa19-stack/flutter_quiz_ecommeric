@@ -11,7 +11,7 @@ class AuthService {
     try {
       Response response = await dio.post(
         "https://e-shoppingapi.runasp.net/api/auth/login",
-        data: {"Email": email, "Password": password},
+        data: {"email": email, "password": password},
       );
       print("LOGIN RESPONSE: ${response.data}");
       AuthModel model = AuthModel.fromJson(response.data);
@@ -37,10 +37,10 @@ class AuthService {
       Response response = await dio.post(
         "https://e-shoppingapi.runasp.net/api/auth/register",
         data: {
-          "Email": email,
-          "Password": password,
-          "Name": name,
-          "Phone": phone,
+            "name": name,
+          "phone": phone,
+          "email": email,
+          "password": password,
         },
       );
 

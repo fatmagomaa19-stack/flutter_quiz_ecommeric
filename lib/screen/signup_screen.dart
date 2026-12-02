@@ -41,7 +41,7 @@ class SignupScreen extends StatelessWidget {
               ),
               SizedBox(height: 10),
               CustomTextfield(
-                label: "UserName",
+                label: "Name",
                 prefixIcon: Icons.person,
                 contrroler: name,
               ),
@@ -63,6 +63,7 @@ class SignupScreen extends StatelessWidget {
                 prefixIcon: Icons.lock,
                 contrroler: password,
                 sufixIcon: Icons.visibility,
+                obscure: true,
               ),
               SizedBox(height: 10),
               ElevatedButton(

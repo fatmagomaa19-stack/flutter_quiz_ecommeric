@@ -3,7 +3,7 @@ class AuthModel {
   final bool status;
   final Map? data;
 
-  new({required this.message, required this.status, required this.data});
+  AuthModel({required this.message, required this.status, required this.data});
   factory AuthModel.fromJson(Map json) {
     return AuthModel(
       message: json["message"],
